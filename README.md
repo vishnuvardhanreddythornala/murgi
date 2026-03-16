@@ -1,1 +1,1 @@
-cyvghbjknlm,.
+cyvghb : EGG : 20
